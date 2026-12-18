@@ -1,0 +1,24 @@
+cat > .gitignore <<'EOF'
+# Go binaries
+*.exe
+*.test
+*.out
+/bin/
+/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Coverage reports
+coverage.txt
+coverage.html
+EOF
